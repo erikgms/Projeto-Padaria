@@ -64,3 +64,4 @@ O passo a passo de uso do sistema está em [`docs/manual-usuario.pdf`](docs/manu
 
 - **Erik**: [GitHub](https://github.com/erikgms) | [LinkedIn](https://www.linkedin.com/in/erikgms)
 - **Gabriel**: [GitHub](https://github.com/GabrielRCunha07) | [LinkedIn](https://www.linkedin.com/in/gabrielrcunha07)   
+  
