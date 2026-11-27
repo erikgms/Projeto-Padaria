@@ -4,8 +4,13 @@ Sistema desktop de gestão para o proprietário de uma padaria: cadastro de prod
 
 Projeto acadêmico do curso de Ciência da Computação (UNIP).
 
-<!-- Adicione aqui um print do Painel do Proprietário -->
-<!-- ![Painel do Proprietário](docs/img/menu.png) -->
+## Telas
+
+![Painel do Proprietário](docs/img/menu.png)
+
+![Gerenciamento de Pedidos](docs/img/pedidos.png)
+
+![Cadastro de Produtos](docs/img/produtos.png)
 
 ## Funcionalidades
 
@@ -40,7 +45,7 @@ Padaria/
 
 1. **Clone o repositório**
    ```
-   git clone https://github.com/SEU_USUARIO/Padaria.git
+   git clone https://github.com/erikgms/Projeto-Padaria.git
    ```
 2. **Crie o banco**: abra o `CriacaoPadariaLID.sql` no SQL Server Management Studio e execute (cria o banco `PadariaLID`, as tabelas e dados de exemplo).
 3. **Baixe o driver JDBC**: [mssql-jdbc](https://learn.microsoft.com/sql/connect/jdbc/download-microsoft-jdbc-driver-for-sql-server) (versão `jre8`/`13.6.0` ou compatível) e coloque o `.jar` na pasta `lib/` do projeto.
@@ -55,7 +60,7 @@ Tabelas: `Produto`, `Cliente`, `Pedido`, `ItemPedido` e `Venda`.
 
 O passo a passo de uso do sistema está em [`docs/manual-usuario.pdf`](docs/manual-usuario.pdf).
 
-## Autor
+## Autores
 
-**Erik**: estudante de Ciência da Computação, em busca da primeira oportunidade em desenvolvimento de software.
-[LinkedIn](https://www.linkedin.com/in/SEU_PERFIL)
+- **Erik**: [GitHub](https://github.com/erikgms) | [LinkedIn](https://www.linkedin.com/in/erikgms)
+- **Gabriel**: [GitHub](https://github.com/GabrielRCunha07) | [LinkedIn](https://www.linkedin.com/in/gabrielrcunha07)
