@@ -1,0 +1,15 @@
+# Compilados do NetBeans
+build/
+dist/
+*.class
+*.jar
+
+# Configurações locais do NetBeans (caminhos do seu PC)
+nbproject/private/
+
+# Credenciais do banco (cada pessoa cria o seu)
+config.properties
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
